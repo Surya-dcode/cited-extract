@@ -1,0 +1,14 @@
+{
+  "name": "product_datasheet",
+  "description": "Key limits and specs from an electronic component or product datasheet.",
+  "fields": [
+    {"name": "part_number", "type": "string", "description": "The main part or model number the datasheet describes."},
+    {"name": "supply_voltage_min_v", "type": "number", "description": "Minimum recommended supply voltage, in volts."},
+    {"name": "supply_voltage_max_v", "type": "number", "description": "Maximum recommended operating supply voltage, in volts (not the absolute maximum rating)."},
+    {"name": "operating_temp_min_c", "type": "number", "description": "Minimum operating temperature, in degrees Celsius."},
+    {"name": "operating_temp_max_c", "type": "number", "description": "Maximum operating temperature, in degrees Celsius."},
+    {"name": "max_clock_mhz", "type": "number", "description": "Maximum clock or operating frequency, in MHz. Convert GHz or kHz to MHz."},
+    {"name": "flash_kb", "type": "integer", "description": "On-chip flash memory, in kilobytes. Convert MB to KB (1 MB = 1024 KB)."},
+    {"name": "package", "type": "string", "description": "Package type, for example QFN-56 or SOIC-8. If several are offered, the first one listed."}
+  ]
+}

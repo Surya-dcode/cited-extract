@@ -1,0 +1,16 @@
+{
+  "template": true,
+  "document": "eval/docs/REPLACE_ME.pdf",
+  "spec": "specs/product_datasheet.json",
+  "expected": {
+    "part_number": "REPLACE with the value you checked by hand",
+    "supply_voltage_min_v": null,
+    "supply_voltage_max_v": null,
+    "operating_temp_min_c": null,
+    "operating_temp_max_c": null,
+    "max_clock_mhz": null,
+    "flash_kb": null,
+    "package": null
+  },
+  "_notes": "Copy this file, remove the template line, and fill expected values by reading the PDF yourself. Use null ONLY when the document truly does not state the field; those nulls are what measure invented values."
+}

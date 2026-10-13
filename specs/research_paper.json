@@ -1,0 +1,12 @@
+{
+  "name": "research_paper",
+  "description": "Basic facts about an empirical machine learning research paper.",
+  "fields": [
+    {"name": "title", "type": "string", "description": "The paper's title."},
+    {"name": "primary_dataset", "type": "string", "description": "The main dataset used for the headline results."},
+    {"name": "model_parameters_millions", "type": "number", "description": "Number of parameters of the main proposed model, in millions. Convert billions to millions."},
+    {"name": "headline_metric_name", "type": "string", "description": "Name of the main evaluation metric reported, for example accuracy, F1 or BLEU."},
+    {"name": "headline_metric_value", "type": "number", "description": "The proposed method's value on that metric on the primary dataset, exactly as reported."},
+    {"name": "code_released", "type": "boolean", "description": "true if the paper says the code is publicly released, false if it says it is not. Null if it doesn't say."}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "annual_report",
+  "description": "Headline facts from a public company's annual report or 10-K filing.",
+  "fields": [
+    {"name": "company_name", "type": "string", "description": "Legal name of the company filing the report."},
+    {"name": "fiscal_year_end", "type": "string", "description": "End date of the fiscal year covered, as written in the report."},
+    {"name": "total_revenue_musd", "type": "number", "description": "Total revenue for the fiscal year, in millions of US dollars. Convert thousands or billions to millions."},
+    {"name": "net_income_musd", "type": "number", "description": "Net income (or loss, as a negative number) for the fiscal year, in millions of US dollars."},
+    {"name": "employees", "type": "integer", "description": "Total number of employees as stated in the report."},
+    {"name": "headquarters_city", "type": "string", "description": "City of the company's principal executive offices."},
+    {"name": "auditor", "type": "string", "description": "Name of the independent registered public accounting firm."}
+  ]
+}
